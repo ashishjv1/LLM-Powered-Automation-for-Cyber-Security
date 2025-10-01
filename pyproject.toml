@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scanner"
+version = "1.0.0"
+description = "Git secrets scanner"
+dependencies = [
+    "openai>=1.0.0",
+    "numpy>=1.20.0",
+    "scipy>=1.7.0",
+]
+
+[project.scripts]
+scan = "main:main"
